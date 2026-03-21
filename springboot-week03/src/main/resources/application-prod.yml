@@ -1,0 +1,26 @@
+server:
+  port: 80
+  servlet:
+
+    context-path: /api
+
+
+spring:
+  application:
+    name: springboot-week03 生产环境
+
+
+
+
+app:
+  app-name: 企业后台管理系统
+  version: 1.0.0
+  description: Spring Boot 3.5.11 实战项目
+  envs: ["dev", "test", "prod"]
+  author:
+    name: sjh
+    website: https://sjh.top
+    email: 1571386747@qq.com
+
+  tokens: 2000
+  enabled:
